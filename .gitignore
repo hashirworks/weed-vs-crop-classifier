@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+data_sample/
+results_sample/
+results_test/
+kaggle/
+report/*_cropped.png
+.claude/
+*.tmp
